@@ -1,55 +1,96 @@
-# SafeStep AI – Fall Detection System
+# AI-Based Fall Detection and Emergency Alert System
+
+## SafeStep AI
+
+An AI-based fall detection and emergency alert system designed to identify potential human falls from video input and provide emergency notifications.
 
 ## Project Overview
-SafeStep AI is an AI-based fall detection project designed to analyze uploaded videos and identify potential fall events using computer vision techniques.
+
+SafeStep AI uses computer vision and pose estimation techniques to analyze human body posture and detect potential fall events. The system provides a web-based interface for video uploading, monitoring, and displaying detection results.
+
+## Key Features
+
+- Video upload and processing
+- Human pose estimation using MediaPipe
+- Fall detection using body posture and torso angle analysis
+- Fall event logging and evaluation
+- Web-based dashboard using Flask
+- Optional emergency SMS notifications using Twilio
 
 ## Technologies Used
+
 - Python
-- Flask
 - OpenCV
 - MediaPipe
+- NumPy
+- Flask
+- Twilio
 - HTML, CSS and JavaScript
 
-## Features
-- Video upload and analysis
-- Computer vision-based human pose analysis
-- Fall detection analysis results
-- Analysis status and event log dashboard
+## Project Workflow
 
-## Project Structure
-- `app.py` – Flask application and backend logic
-- `requirements.txt` – Python dependencies
-- `templates/` – HTML templates
-- `static/` – CSS, JavaScript and other static assets
-- `uploads/` – Uploaded videos, if used locally
+1. Upload a video through the web interface.
+2. OpenCV processes the video frames.
+3. MediaPipe detects human body landmarks.
+4. The system analyzes body posture and torso angle.
+5. Potential fall events are detected based on the implemented threshold and duration conditions.
+6. Detection results are displayed and logged.
+7. Twilio can be used for emergency SMS notifications when configured.
 
 ## Installation and Setup
 
-1. Install Python 3.11.
-2. Clone or download this repository.
-3. Open the project folder in VS Code.
-4. Create and activate a virtual environment.
+### 1. Clone the repository
 
-On Windows PowerShell:
-
-```powershell
-py -3.11 -m venv .venv311
-.\.venv311\Scripts\Activate.ps1
+```bash
+git clone YOUR_REPOSITORY_URL
+cd AI-Fall-Detection
 ```
 
-5. Install dependencies:
+### 2. Create a virtual environment
 
-```powershell
-python -m pip install -r requirements.txt
+```bash
+python -m venv .venv
 ```
 
-6. Run the application:
+### 3. Activate the environment
 
-```powershell
+Windows:
+
+```bash
+.venv\\Scripts\\activate
+```
+
+### 4. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Configure environment variables
+
+Create a `.env` file locally and add your Twilio credentials if SMS notifications are required.
+
+Never upload your `.env` file or secret credentials to GitHub.
+
+### 6. Run the application
+
+```bash
 python app.py
 ```
 
-7. Open the local URL shown in the terminal, usually `http://127.0.0.1:5000`.
+Open the local Flask URL displayed in the terminal.
 
-## Disclaimer
-This project is intended for academic demonstration. Fall detection results should be verified by a human observer and must not be treated as a substitute for professional emergency monitoring.
+## Future Improvements
+
+- Improve fall detection accuracy across different environments.
+- Reduce false-positive detections.
+- Enhance real-time monitoring.
+- Improve emergency notification reliability.
+
+## Author
+
+Tawcharanan Kaur
+
+## Project Type
+
+Academic Project | AI & Machine Learning | Computer Vision
