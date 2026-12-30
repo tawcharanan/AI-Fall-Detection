@@ -42,8 +42,7 @@ SafeStep AI uses computer vision and pose estimation techniques to analyze human
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd AI-Fall-Detection
+git clone https://github.com/tawcharanan/AI-Fall-Detection.git
 ```
 
 ### 2. Create a virtual environment
